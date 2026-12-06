@@ -1,7 +1,7 @@
 # Integration Status Report
 
-> Last updated: 2026-11-29T05:29:50Z
-> Commit: `3895c253eaa33c6013b8bf8642c9b72c4fe3ca88`
+> Last updated: 2026-12-06T05:42:40Z
+> Commit: `29c1989fbef92fa9f78a56b486002f03797ea17a`
 > Pipeline: **FAILED**
 
 ## Summary
@@ -12,7 +12,7 @@
 | Failed | 2 |
 | Skipped | 32 |
 | Coverage | 75.4% |
-| Duration | 150.65s |
+| Duration | 143.92s |
 
 ## Feature Breakdown
 | Feature / Module | Tests | Status | Duration (s) | Errors |
@@ -50,8 +50,8 @@
 ## Trend
 | Run | Timestamp | Tests | Coverage | Status |
 |-----|-----------|-------|----------|--------|
-| Current | 2026-11-29T05:29:50Z | 2700 | 75.4% | FAILED |
-| Previous | 2026-11-22T04:57:16Z | 2700 | 75.4% | FAILED |
+| Current | 2026-12-06T05:42:40Z | 2700 | 75.4% | FAILED |
+| Previous | 2026-11-29T05:29:50Z | 2700 | 75.4% | FAILED |
 
 ### Health Delta
 - Tests: +0 vs previous
