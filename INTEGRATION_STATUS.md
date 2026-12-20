@@ -1,7 +1,7 @@
 # Integration Status Report
 
-> Last updated: 2026-12-13T11:33:25Z
-> Commit: `abd3802afb8aa1fb36cb3abf59afe6f4cfd77b9c`
+> Last updated: 2026-12-20T03:34:18Z
+> Commit: `2405e8d20c54259dd89f37a39057b5b4ec2aff9f`
 > Pipeline: **FAILED**
 
 ## Summary
@@ -12,7 +12,7 @@
 | Failed | 2 |
 | Skipped | 32 |
 | Coverage | 75.4% |
-| Duration | 137.43s |
+| Duration | 154.74s |
 
 ## Feature Breakdown
 | Feature / Module | Tests | Status | Duration (s) | Errors |
@@ -31,7 +31,7 @@
 ## Coverage Breakdown
 | Module | Coverage |
 |--------|----------|
-| `signal_engine` | 48.1% |
+| `signal_engine` | 47.8% |
 | `assembler` | 66.5% |
 | `broker_svc` | 66.9% |
 | `market_data` | 74.4% |
@@ -50,8 +50,8 @@
 ## Trend
 | Run | Timestamp | Tests | Coverage | Status |
 |-----|-----------|-------|----------|--------|
-| Current | 2026-12-13T11:33:25Z | 2700 | 75.4% | FAILED |
-| Previous | 2026-12-06T05:42:40Z | 2700 | 75.4% | FAILED |
+| Current | 2026-12-20T03:34:18Z | 2700 | 75.4% | FAILED |
+| Previous | 2026-12-13T11:33:25Z | 2700 | 75.4% | FAILED |
 
 ### Health Delta
 - Tests: +0 vs previous
